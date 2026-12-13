@@ -26,6 +26,6 @@ test("End to End Automation", async ({ page }) => {
   await checkOutpp.checkoutProcess(userE);
   await checkOutpp.selectCountry();
   await checkOutpp.thankyou();
-
   await page.pause();
+  
 });
