@@ -19,6 +19,7 @@ export default defineConfig({
     //...devices ['iPhone 15 Pro Max']
     viewport: { width: 1920, height: 1080 },
   },
+  
 });
 
 
